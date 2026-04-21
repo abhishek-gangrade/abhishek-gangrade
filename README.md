@@ -11,26 +11,42 @@
 
 ### 👨‍💻 About Me
 - 🎓 Pre-final year B.Tech Computer Science student at Medi-Caps University  
-- 🌐 Strong interest in **Computer Networking & Software Development**  
-- 📜 CCNA certified (Cisco Networking Academy)  
-- 💻 Skilled in **Java, Python, and MERN Stack**  
+- 🌐 Strong interest in Computer Networking & Software Development  
+- 📜 CCNA Certified (Cisco Networking Academy)  
+- 💻 Skilled in Java, Python, and MERN Stack  
 - 🚀 Passionate about building real-world applications and learning modern technologies  
 
 ---
 
 ### 🚀 What I'm Doing
-- 🔭 Currently working on: **Web Development Projects (MERN Stack)**  
-- 🌱 Currently learning: **Advanced Networking & Backend Development**  
-- 🤝 Looking to collaborate on: **Web Development & Networking Projects**  
-- 💬 Ask me about: **Java, Networking, and Web Development**  
+- 🔭 Currently working on: Web Development (MERN Stack)  
+- 🌱 Currently learning: Advanced Networking & Backend Development  
+- 🤝 Looking to collaborate on: Web & Networking Projects  
+- 💬 Ask me about: Java, Networking, Web Development  
 
 ---
 
 ### 🛠️ Tech Stack
-- **Programming:** Java, Python  
-- **Networking:** Routing, Switching, VLAN, DHCP, FHRP, TCP/IP  
-- **Web Development:** MongoDB, Express.js, React, Node.js  
-- **Tools:** Git, VS Code, Cisco Packet Tracer  
+
+#### 💻 Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+#### 🌐 Web Development
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+#### 🌐 Networking
+![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Networking](https://img.shields.io/badge/Routing%20%7C%20Switching%20%7C%20VLAN-blue?style=for-the-badge)
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge)
+
+#### 🛠️ Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge)
 
 ---
 
@@ -38,15 +54,6 @@
 - CCNA: Introduction to Networks – Cisco Networking Academy  
 - CCNA: Switching, Routing, and Wireless Essentials  
 - Python Essentials 1 – Cisco Networking Academy  
-
----
-
-### 📂 Projects
-#### 🔹 Static Routing Network Design & Implementation
-- Designed network with 3 routers and multiple subnets  
-- Configured IP addressing and static routing  
-- Achieved full end-to-end connectivity  
-- Debugged network using simulation mode  
 
 ---
 
